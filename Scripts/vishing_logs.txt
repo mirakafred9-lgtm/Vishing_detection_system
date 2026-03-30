@@ -1,0 +1,188 @@
+[2026-03-24 10:26:38] hey Google | ✅ SAFE | Risk Score: 0%
+[2026-03-24 10:27:01] what county has been blocked | ✅ SAFE | Risk Score: 0%
+[2026-03-24 10:27:11] eventually | ✅ SAFE | Risk Score: 0%
+[2026-03-24 10:27:15] account has been blocked | ⚠️ SUSPICIOUS | Risk Score: 25%
+[2026-03-24 10:27:20] play | ✅ SAFE | Risk Score: 0%
+[2026-03-24 10:28:22] sending me up in | ✅ SAFE | Risk Score: 0%
+[2026-03-24 10:37:08] blocked | ✅ SAFE | Risk Score: 0%
+[2026-03-24 10:37:36] add | ✅ SAFE | Risk Score: 0%
+[2026-03-24 10:39:56] what is the weather | ✅ SAFE | Risk Score: 0%
+[2026-03-24 10:39:59] play the greatest Showman | ✅ SAFE | Risk Score: 0%
+[21:20:53] hello | 🗣 LIVE | 0%
+[21:21:03] walk | 🗣 LIVE | 0%
+[21:21:05] what country | 🗣 LIVE | 0%
+[21:21:07] broadcast | 🗣 LIVE | 0%
+[21:21:09] what countries | 🗣 LIVE | 0%
+[21:21:31] how are you | 🗣 LIVE | 0%
+[21:21:33] how are you how are you | 🗣 LIVE | 0%
+[21:21:35] how are you | 🗣 LIVE | 0%
+[21:21:42] thank you | 🗣 LIVE | 0%
+[21:21:56] Philippine | ⚠️ SUSPICIOUS | 12%
+[21:21:58] big bean | 🗣 LIVE | 0%
+[21:22:08] urgent | ⚠️ SUSPICIOUS | 12%
+[21:22:24] when will I need the song | 🗣 LIVE | 0%
+[21:38:35] Halo | 🗣 LIVE | 0%
+[21:38:37] Halo CE my | 🗣 LIVE | 0%
+[21:38:53] Indiana | 🗣 LIVE | 0%
+[21:38:55] adjust | 🗣 LIVE | 0%
+[21:39:05] password | ⚠️ SUSPICIOUS | 9%
+[21:39:13] hello | 🗣 LIVE | 0%
+[21:39:24] don't | 🗣 LIVE | 0%
+[21:39:46] registration | 🗣 LIVE | 0%
+[21:39:52] Christianity | 🗣 LIVE | 0%
+[21:40:22] are you asking | 🗣 LIVE | 0%
+[21:40:25] Google you have been blocked | 🗣 LIVE | 0%
+[21:40:26] how do you have been blocked | 🗣 LIVE | 0%
+[21:40:34] indeed | 🗣 LIVE | 0%
+[21:40:36] in heat press | 🗣 LIVE | 0%
+[21:40:42] sea fish | 🗣 LIVE | 0%
+[21:40:44] social disease | 🗣 LIVE | 0%
+[21:40:46] fees | 🗣 LIVE | 0%
+[21:40:48] is the nearest | 🗣 LIVE | 0%
+[21:40:50] nearest free | 🗣 LIVE | 0%
+[21:40:52] nearest fees | 🗣 LIVE | 0%
+[21:40:56] yes please | 🗣 LIVE | 0%
+[21:41:06] verify you | ⚠️ SUSPICIOUS | 9%
+[21:41:10] Define | 🗣 LIVE | 0%
+[21:41:16] pin pin | ⚠️ SUSPICIOUS | 9%
+[21:41:18] pin Pini | ⚠️ SUSPICIOUS | 9%
+[21:41:20] 15 penny | 🗣 LIVE | 0%
+[21:41:22] beanie | 🗣 LIVE | 0%
+[21:41:32] send money deliver | 🗣 LIVE | 0%
+[21:41:34] send money delivery | 🗣 LIVE | 0%
+[21:41:39] play Daily Planet | 🗣 LIVE | 0%
+[21:50:49] hello | 🗣 LIVE | 0%
+[21:50:51] hello your password | ⚠️ SUSPICIOUS | 9%
+[21:50:53] your password | ⚠️ SUSPICIOUS | 9%
+[21:51:13] food | 🗣 LIVE | 0%
+[21:51:23] is his | 🗣 LIVE | 0%
+[21:51:25] is his curious | 🗣 LIVE | 0%
+[21:51:28] is PDS | 🗣 LIVE | 0%
+[21:51:35] history | 🗣 LIVE | 0%
+[21:51:43] verify | ⚠️ SUSPICIOUS | 9%
+[21:51:50] count | 🗣 LIVE | 0%
+[21:51:54] don't | 🗣 LIVE | 0%
+[21:52:13] and | 🗣 LIVE | 0%
+[21:52:16] a schooling from | 🗣 LIVE | 0%
+[21:52:18] is calling from Little | 🗣 LIVE | 0%
+[21:52:20] scoring from little man is good | 🗣 LIVE | 0%
+[21:52:24] little man is good | 🗣 LIVE | 0%
+[21:52:28] play Roman is good | 🗣 LIVE | 0%
+[21:52:30] when is Google | 🗣 LIVE | 0%
+[22:04:51] Define | 🗣 LIVE | 0%
+[22:04:53] Empire | 🗣 LIVE | 0%
+[22:04:56] why you are | 🗣 LIVE | 0%
+[22:04:58] Empire | 🗣 LIVE | 0%
+[22:05:01] volume up | 🗣 LIVE | 0%
+[22:05:02] why are you | 🗣 LIVE | 0%
+[22:05:04] volume up | 🗣 LIVE | 0%
+[22:05:11] why are you up | 🗣 LIVE | 0%
+[22:05:13] Empire 35 | 🗣 LIVE | 0%
+[22:05:14] why you are beautiful | 🗣 LIVE | 0%
+[22:09:04] one | LIVE | 0%
+[22:09:29] Define | LIVE | 0%
+[22:09:33] iPhone | LIVE | 0%
+[22:50:59] little little | LIVE | 0%
+[22:51:07] hello hello hello | LIVE | 0%
+[2026-03-25 09:39:33] little | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:39:48] password password | ⚠️ SUSPICIOUS | Risk Score: 12%
+[2026-03-25 09:40:06] verify | ⚠️ SUSPICIOUS | Risk Score: 12%
+[2026-03-25 09:40:37] according to | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:40:46] how are you | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:40:55] play Maroon 5 | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:40:59] counties blocked | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:41:04] wooden building | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:41:09] account | ⚠️ SUSPICIOUS | Risk Score: 12%
+[2026-03-25 09:41:14] calculator | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:41:23] back | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:41:27] Bank | ⚠️ SUSPICIOUS | Risk Score: 12%
+[2026-03-25 09:41:32] Bank password | ⚠️ SUSPICIOUS | Risk Score: 25%
+[2026-03-25 09:42:03] Google | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:42:08] what are you | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:42:22] when will make it easy | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:42:26] are you | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:42:31] anywhere | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:42:49] the weather | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:42:58] tonight | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:43:03] you download | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:43:08] in the United States 1111 | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:43:26] first one | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:43:31] just downloading clear gas station | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:43:36] what is the latest version | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:43:41] remind me to download that one | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:43:47] you don't need the latest one | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:43:51] find a group there is someone who has | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:44:18] job | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:44:22] posted something very good | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:44:27] this one | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:44:41] Indian movies | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:44:59] does the latest one they say | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:45:04] 21 we are downloading | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:45:10] 1195 | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:45:14] feast | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:45:20] I'm going to be in Richmond Virginia | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:45:38] play music for | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:46:10] Hakuna movie | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:57:09] hey Google | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:57:32] Google Grandpa how are you | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:57:37] Christina Lee | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:57:46] I'm calling from | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:57:51] European | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:57:56] mobile money agent | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:58:01] remind me soon | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:58:05] fifth | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:58:10] 30 video game Saturday game | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:58:16] universe | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:58:21] mobile medicines not today | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:58:31] 30 over 35 | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:58:36] shut up Google | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:58:40] 80 mobile money | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:58:45] I'm call | ✅ SAFE | Risk Score: 0%
+[2026-03-25 09:58:50] password | ⚠️ SUSPICIOUS | Risk Score: 12%
+[2026-03-25 10:28:11] definition | ✅ SAFE | Risk Score: 0%
+[2026-03-25 10:28:16] very special | ✅ SAFE | Risk Score: 0%
+[2026-03-25 10:28:21] download | ✅ SAFE | Risk Score: 0%
+[2026-03-25 10:28:25] verify | ⚠️ SUSPICIOUS | Risk Score: 12%
+[2026-03-25 10:28:30] what | ✅ SAFE | Risk Score: 0%
+[2026-03-25 10:28:43] account | ⚠️ SUSPICIOUS | Risk Score: 12%
+[2026-03-25 10:28:57] locked | ✅ SAFE | Risk Score: 0%
+[2026-03-25 10:31:01] good morning babe | ✅ SAFE | Risk Score: 0%
+[2026-03-25 10:31:23] take me to check it again | ✅ SAFE | Risk Score: 0%
+[2026-03-25 10:31:50] 6744 | ✅ SAFE | Risk Score: 0%
+[2026-03-25 10:32:22] find any extra credit union | ✅ SAFE | Risk Score: 0%
+[2026-03-25 10:32:40] chicken music about country | ✅ SAFE | Risk Score: 0%
+[2026-03-25 10:34:55] definition | ✅ SAFE | Risk Score: 0%
+[2026-03-25 10:35:17] I | ✅ SAFE | Risk Score: 0%
+[2026-03-25 11:22:37] taco salad | ✅ SAFE | Risk Score: 0%
+[2026-03-25 11:45:04] Sentosa | ✅ SAFE | Risk Score: 0%
+[2026-03-25 11:45:13] Brooklyn movie | ✅ SAFE | Risk Score: 0%
+[2026-03-25 12:15:31] call 93 | ✅ SAFE | Risk Score: 0%
+[2026-03-25 12:16:24] hello hello hello how are you | ✅ SAFE | Risk Score: 0%
+[2026-03-25 12:16:33] Who is Anya decals | ✅ SAFE | Risk Score: 0%
+[2026-03-25 12:16:43] Twilight Twilight | ✅ SAFE | Risk Score: 0%
+[2026-03-25 12:16:48] 2127 | ✅ SAFE | Risk Score: 0%
+[2026-03-25 12:17:07] 295 from Sam | ✅ SAFE | Risk Score: 0%
+[2026-03-25 12:17:16] Indian mineral | ✅ SAFE | Risk Score: 0%
+[2026-03-26 11:01:46] Halo movies | ✅ SAFE | Risk Score: 0%
+[2026-03-26 11:03:14] super to is all about | ✅ SAFE | Risk Score: 0%
+[2026-03-26 11:03:18] fishing | ✅ SAFE | Risk Score: 0%
+[2026-03-26 11:03:23] as we all know | ✅ SAFE | Risk Score: 0%
+[2026-03-26 11:03:28] social engineering | ✅ SAFE | Risk Score: 0%
+[2026-03-26 11:03:33] play voicemail | ✅ SAFE | Risk Score: 0%
+[2026-03-26 11:03:48] from being | ✅ SAFE | Risk Score: 0%
+[2026-03-26 11:03:58] towards | ✅ SAFE | Risk Score: 0%
+[2026-03-26 11:04:03] you know in Uganda | ✅ SAFE | Risk Score: 0%
+[2026-03-26 11:04:08] robots Windows guys | ✅ SAFE | Risk Score: 0%
+[2026-03-26 11:04:13] when they call you they will | ✅ SAFE | Risk Score: 0%
+[2026-03-26 11:04:17] account verification | ⚠️ SUSPICIOUS | Risk Score: 12%
+[2026-03-26 11:04:28] again it will provide us | ✅ SAFE | Risk Score: 0%
+[2026-03-26 11:04:32] it will provide us | ✅ SAFE | Risk Score: 0%
+[2026-03-26 11:04:41] that's very time | ✅ SAFE | Risk Score: 0%
+[2026-03-26 11:04:46] I need to detect whether someone has | ✅ SAFE | Risk Score: 0%
+[2026-03-26 11:04:51] Asian Bean | ✅ SAFE | Risk Score: 0%
+[2026-03-26 11:04:56] detecting as someone maybe | ✅ SAFE | Risk Score: 0%
+[2026-03-26 11:05:01] does 20 minutes it will keep on | ✅ SAFE | Risk Score: 0%
+[2026-03-26 11:05:06] addicting | ✅ SAFE | Risk Score: 0%
+[2026-03-26 11:05:15] yes | ✅ SAFE | Risk Score: 0%
+[2026-03-26 11:05:20] and I'll talk to you later | ✅ SAFE | Risk Score: 0%
+[2026-03-26 11:05:25] you can see a | ✅ SAFE | Risk Score: 0%

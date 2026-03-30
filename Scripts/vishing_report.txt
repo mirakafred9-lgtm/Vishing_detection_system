@@ -1,0 +1,5 @@
+📊 Vishing Detection Report
+Total Calls Analyzed: 23
+Safe Calls: 22
+Suspicious Calls: 1
+High Risk Calls: 0
